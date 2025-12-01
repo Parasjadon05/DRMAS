@@ -1,0 +1,11 @@
+# Google App Engine / Cloud Run configuration
+runtime: python310
+
+env_variables:
+  MONGODB_DATABASE: drmas
+  LOG_LEVEL: INFO
+
+# For Cloud Run, use cloudbuild.yaml instead
+# This file is for App Engine deployment
+
+

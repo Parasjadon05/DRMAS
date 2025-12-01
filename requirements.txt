@@ -1,0 +1,50 @@
+# Google Agent Development Kit (ADK)
+google-adk>=1.19.0
+google-generativeai>=0.3.0
+google-ai-generativelanguage>=0.4.0
+
+# MongoDB
+pymongo>=4.6.0
+motor>=3.3.0
+
+# HTTP requests and API clients
+requests>=2.31.0
+httpx>=0.25.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Data processing
+pandas>=2.1.0
+numpy>=1.26.0
+
+# Date/time handling
+python-dateutil>=2.8.2
+
+# Logging and observability
+structlog>=23.2.0
+opentelemetry-api>=1.21.0
+opentelemetry-sdk>=1.21.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
+# Type hints
+typing-extensions>=4.8.0
+
+# Async support
+asyncio>=3.4.3
+aiohttp>=3.9.0
+
+# JSON handling
+pydantic>=2.5.0
+
+# Google Gemini AI
+google-generativeai>=0.3.0
+
+# Web API (FastAPI)
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
