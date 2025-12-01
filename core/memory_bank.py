@@ -32,8 +32,7 @@ class MemoryBank:
         if not self.connection_uri:
             raise ValueError(
                 "MONGODB_URI not configured. Please set it in your .env file.\n"
-                "Get a free MongoDB Atlas cluster at: https://www.mongodb.com/cloud/atlas\n"
-                "Format: mongodb+srv://username:password@cluster.mongodb.net/"
+                "Get a free MongoDB Atlas cluster at: https://www.mongodb.com/cloud/atlas"
             )
 
     async def connect(self):
@@ -47,18 +46,15 @@ class MemoryBank:
         if not self.connection_uri:
             raise ValueError(
                 "MONGODB_URI not configured. Please set it in your .env file.\n"
-                "Get a free MongoDB Atlas cluster at: https://www.mongodb.com/cloud/atlas\n"
-                "Format: mongodb+srv://username:password@cluster.mongodb.net/"
+                "Get a free MongoDB Atlas cluster at: https://www.mongodb.com/cloud/atlas"
             )
         
         # Validate Atlas connection string format
-        if not self.connection_uri.startswith("mongodb+srv://") and not self.connection_uri.startswith("mongodb://"):
-            raise ValueError(
-                "Invalid MongoDB URI format. Expected:\n"
-                "  MongoDB Atlas: mongodb+srv://username:password@cluster.mongodb.net/\n"
-                "  Local MongoDB: mongodb://localhost:27017/\n"
-                f"Got: {self.connection_uri[:50]}..."
-            )
+            if not self.connection_uri.startswith("mongodb+srv://") and not self.connection_uri.startswith("mongodb://"):
+                raise ValueError(
+                    "Invalid MongoDB URI format. Expected mongodb+srv:// or mongodb:// prefix.\n"
+                    f"Got: {self.connection_uri[:50]}..."
+                )
         
         try:
             # Connect to MongoDB Atlas
@@ -103,7 +99,6 @@ class MemoryBank:
                 raise ValueError(
                     f"Failed to connect to MongoDB Atlas: {error_msg}\n"
                     f"Please verify your MONGODB_URI is correct.\n"
-                    f"Format: mongodb+srv://username:password@cluster.mongodb.net/\n"
                     f"Get help: https://www.mongodb.com/docs/atlas/troubleshoot-connection/"
                 ) from e
 
