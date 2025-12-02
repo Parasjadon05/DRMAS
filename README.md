@@ -336,15 +336,9 @@ This system uses **REAL APIs only** - no mock data or simulations. All tools req
 
 If API keys are missing, the system will fail with clear error messages indicating what's needed.
 
-## 📝 License
-
-MIT License
-
-## 👥 Team
-
-[Your Name/Team Name]
+Paras
 
 ## 🎬 Video Submission
 
-[Link to YouTube video demonstrating the system]
+https://youtu.be/rMEvrzpJi-c?si=MZrBRpu7BoGz2ZBf
 
